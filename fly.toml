@@ -1,9 +1,9 @@
-# fly.toml app configuration file generated for nike-job-opportunity on 2025-12-16T17:49:44Z
+# fly.toml app configuration file generated for selbyjenningsjobs-calendly on 2026-01-02T22:51:55Z
 #
 # See https://fly.io/docs/reference/configuration/ for information about how to use this file.
 #
 
-app = 'nike-job-opportunity'
+app = 'selbyjenningsjobs-calendly'
 primary_region = 'fra'
 
 [build]
